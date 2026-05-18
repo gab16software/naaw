@@ -1,0 +1,137 @@
+{
+  "templateId": "Resume4",
+  "fontFamily": "Open Sans",
+  "fontSizeOffset": 0,
+  "sections": [
+    {
+      "name": "userMetadata",
+      "order": 1,
+      "isVisible": true,
+      "content": {
+        "imageUrl": "",
+        "fullName": "Jordan Candidate",
+        "jobTitle": "Product-Minded Full Stack Engineer",
+        "summary": "Engineer with a bias toward tidy systems, readable interfaces, and shipping useful things quickly. Experienced across product development, frontend architecture, and API-driven applications.",
+        "email": "jordan@example.com",
+        "phone": "+1 555 010 2026",
+        "location": "Remote",
+        "address": "",
+        "linkedin": "linkedin.com/in/jordancandidate",
+        "website": "naaw.dev"
+      }
+    },
+    {
+      "name": "workExperience",
+      "order": 2,
+      "isVisible": true,
+      "content": [
+        {
+          "companyName": "Very Serious Software Co.",
+          "title": "Senior Full Stack Engineer",
+          "location": "Remote",
+          "employmentType": "Full-Time",
+          "startDate": "2022-03",
+          "endDate": "",
+          "isActivePosition": true,
+          "summary": "Built product-facing features from discovery through release while keeping the codebase navigable for the next person.",
+          "responsibilities": [
+            "Owned customer-facing dashboard improvements across Vue and API layers",
+            "Partnered with design and product to reduce handoff friction"
+          ],
+          "achievements": [
+            "Cut onboarding drop-off by 18%",
+            "Introduced shared UI patterns that reduced duplicated implementation work"
+          ],
+          "techStack": ["Vue", "Nuxt", "TypeScript", "Node.js", "PostgreSQL"]
+        },
+        {
+          "companyName": "Quiet Infrastructure Labs",
+          "title": "Software Engineer",
+          "location": "Bucharest, RO",
+          "employmentType": "Full-Time",
+          "startDate": "2019-06",
+          "endDate": "2022-02",
+          "isActivePosition": false,
+          "summary": "Worked on internal tools and platform improvements with a focus on reliability, observability, and maintainable delivery pipelines.",
+          "responsibilities": [
+            "Implemented admin tooling for support and operations teams",
+            "Improved CI quality gates and deployment confidence"
+          ],
+          "achievements": [
+            "Reduced incident triage time with better logs and dashboards"
+          ],
+          "techStack": ["React", "Python", "Docker", "AWS"]
+        }
+      ]
+    },
+    {
+      "name": "education",
+      "order": 3,
+      "isVisible": true,
+      "content": [
+        {
+          "institutionName": "University of Somewhere",
+          "fieldOfStudy": "Computer Science",
+          "location": "Cluj-Napoca, RO",
+          "startDate": "2015-10",
+          "endDate": "2019-06",
+          "isActivePosition": false,
+          "summary": "Studied software engineering, distributed systems, and human-computer interaction.",
+          "skills": ["Algorithms", "Data Structures", "Databases"]
+        }
+      ]
+    },
+    {
+      "name": "certifications",
+      "order": 4,
+      "isVisible": true,
+      "content": [
+        {
+          "title": "AWS Certified Developer",
+          "organization": "Amazon Web Services",
+          "startDate": "2023-04",
+          "endDate": "",
+          "isActivePosition": true,
+          "credentialId": "AWS-EXAMPLE-1234",
+          "credentialLink": "",
+          "skills": ["AWS", "Cloud", "Deployment"]
+        }
+      ]
+    },
+    {
+      "name": "projects",
+      "order": 5,
+      "isVisible": true,
+      "content": [
+        {
+          "title": "NAAW",
+          "subtitle": "Open source resume builder",
+          "startDate": "2026-05",
+          "endDate": "",
+          "isActivePosition": true,
+          "summary": "A lightweight resume editor with JSON export, PDF export, and optional bring-your-own-token AI tailoring.",
+          "achievements": [
+            "Designed for a small surface area and transparent user control"
+          ],
+          "skills": ["Nuxt", "Vue", "UX Writing"],
+          "presentationUrl": "https://github.com/gab16software/naaw"
+        }
+      ]
+    },
+    {
+      "name": "skills",
+      "order": 6,
+      "isVisible": true,
+      "content": {
+        "softSkills": ["Communication", "Mentoring", "Prioritization"],
+        "hardSkills": ["Vue", "Nuxt", "TypeScript", "Node.js", "REST APIs", "SQL"]
+      }
+    },
+    {
+      "name": "customSections",
+      "order": 7,
+      "isVisible": false,
+      "content": []
+    }
+  ]
+}

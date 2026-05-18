@@ -1,0 +1,17 @@
+{
+  "name": "naaw",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "@ceereals/vue-pdf": "^0.3.1",
+    "nuxt": "^3.12.4",
+    "vue": "^3.4.29",
+    "vue-chartjs": "^5.3.3"
+  }
+}
